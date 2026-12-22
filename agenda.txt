@@ -1,11 +1,527 @@
 25/03/2019
-Torneo Clausura 
+Torneo Apertura LPF
+TORNEO APERTURA 2027
+ FECHA 1 – 24/01/2027
+ Argentinos – Gimnasia (Mza.)
+ Racing – Godoy Cruz
+ River – Gimnasia
+ Unión – Belgrano
+ Lanús – San Lorenzo
+ Newell’s – Barracas Central
+ Central Córdoba – Defensa y Justicia
+ Ind. Rivadavia Mza. – Platense
+ Deportivo Madryn – Independiente
+ Estudiantes – Boca
+ Talleres – Instituto
+ Huracán – Banfield
+ Deportivo Riestra – Rosario Central
+ Sarmiento – Atlético Tucumán
+ Tigre – Vélez
+ FECHA 2 – 31/01/2027
+ Defensa y Justicia – Newell’s
+ Barracas Central – Lanús
+ San Lorenzo – Unión
+ Belgrano – River
+ Gimnasia – Racing
+ Godoy Cruz – Argentinos
+ Gimnasia (Mza.) – Tigre
+ Rosario Central – Sarmiento
+ Banfield – Deportivo Riestra
+ Instituto – Huracán
+ Boca – Talleres
+ Independiente – Estudiantes
+ Platense – Deportivo Madryn
+ Vélez – Ind. Rivadavia Mza.
+ Atlético Tucumán – Central Córdoba
+ FECHA 3 – 07/02/2027
+ Tigre – Godoy Cruz
+ Argentinos – Gimnasia
+ Racing – Belgrano
+ Boca – San Lorenzo
+ Unión – Barracas Central
+ Lanús – Defensa y Justicia
+ Newell’s – Central Córdoba
+ Deportivo Madryn – Vélez
+ Estudiantes – Platense
+ Talleres – Independiente
+ Huracán – River
+ Deportivo Riestra – Instituto
+ Sarmiento – Banfield
+ Rosario Central – Atlético Tucumán
+ Gimnasia (Mza.) – Ind. Rivadavia Mza.
+ FECHA 4 – 14/02/2027
+ Central Córdoba – Lanús
+ Defensa y Justicia – Unión
+ Barracas Central – Boca
+ San Lorenzo – Racing
+ Belgrano – Argentinos
+ Gimnasia – Tigre
+ Godoy Cruz – Gimnasia (Mza.)
+ Banfield – Atlético Tucumán
+ Instituto – Sarmiento
+ River – Deportivo Riestra
+ Independiente – Huracán
+ Platense – Talleres
+ Vélez – Estudiantes
+ Ind. Rivadavia Mza. – Deportivo Madryn
+ Newell’s – Rosario Central
+ FECHA 5 – 21/02/2027
+ Gimnasia (Mza.) – Gimnasia
+ Tigre – Belgrano
+ Argentinos – San Lorenzo
+ Racing – Barracas Central
+ River – Defensa y Justicia
+ Unión – Central Córdoba
+ Lanús – Newell’s
+ Estudiantes – Ind. Rivadavia Mza.
+ Talleres – Vélez
+ Huracán – Platense
+ Deportivo Riestra – Independiente
+ Sarmiento – Boca
+ Atlético Tucumán – Instituto
+ Rosario Central – Banfield
+ Godoy Cruz – Deportivo Madryn
+ FECHA 6 – 28/02/2027
+ Newell’s – Unión
+ Central Córdoba – River
+ Defensa y Justicia – Racing
+ Barracas Central – Argentinos
+ San Lorenzo – Tigre
+ Belgrano – Gimnasia (Mza.)
+ Gimnasia – Godoy Cruz
+ Instituto – Rosario Central
+ Boca – Atlético Tucumán
+ Independiente – Sarmiento
+ Platense – Deportivo Riestra
+ Vélez – Huracán
+ Ind. Rivadavia Mza. – Talleres
+ Deportivo Madryn – Estudiantes
+ Lanús – Banfield
+ FECHA 7 – 07/03/2027
+ Godoy Cruz – Belgrano
+ Gimnasia (Mza.) – San Lorenzo
+ Tigre – Barracas Central
+ Argentinos – Defensa y Justicia
+ Racing – Central Córdoba
+ Boca – Newell’s
+ Unión – Lanús
+ Talleres – Deportivo Madryn
+ Huracán – Ind. Rivadavia Mza.
+ Deportivo Riestra – Vélez
+ Sarmiento – Platense
+ Atlético Tucumán – Independiente
+ Rosario Central – River
+ Banfield – Instituto
+ Gimnasia – Estudiantes
+ FECHA 8 – 14/03/2027
+ Lanús – Boca
+ Newell’s – Racing
+ Central Córdoba – Argentinos
+ Defensa y Justicia – Tigre
+ Barracas Central – Gimnasia (Mza.)
+ San Lorenzo – Godoy Cruz
+ Belgrano – Gimnasia
+ River – Banfield
+ Independiente – Rosario Central
+ Platense – Atlético Tucumán
+ Vélez – Sarmiento
+ Ind. Rivadavia Mza. – Deportivo Riestra
+ Deportivo Madryn – Huracán
+ Estudiantes – Talleres
+ Unión – Instituto
+ FECHA 9 – 21/03/2027
+ Gimnasia – San Lorenzo
+ Godoy Cruz – Barracas Central
+ Gimnasia (Mza.) – Defensa y Justicia
+ Tigre – Central Córdoba
+ Argentinos – Newell’s
+ Racing – Lanús
+ River – Unión
+ Huracán – Estudiantes
+ Deportivo Riestra – Deportivo Madryn
+ Sarmiento – Ind. Rivadavia Mza.
+ Atlético Tucumán – Vélez
+ Rosario Central – Platense
+ Banfield – Independiente
+ Instituto – Boca
+ Belgrano – Talleres
+ FECHA 10 – 04/04/2027
+ Unión – Racing
+ Lanús – Argentinos
+ Newell’s – Tigre
+ Central Córdoba – Gimnasia (Mza.)
+ Defensa y Justicia – Godoy Cruz
+ Barracas Central – Gimnasia
+ San Lorenzo – Belgrano
+ Independiente – Instituto
+ Platense – Banfield
+ Vélez – Rosario Central
+ Ind. Rivadavia Mza. – Atlético Tucumán
+ Deportivo Madryn – Sarmiento
+ Estudiantes – Deportivo Riestra
+ Talleres – Huracán
+ Boca – River
+ FECHA 11 – 11/04/2027
+ Belgrano – Barracas Central
+ Gimnasia – Defensa y Justicia
+ Godoy Cruz – Central Córdoba
+ Gimnasia (Mza.) – Newell’s
+ Tigre – Lanús
+ Argentinos – Unión
+ Racing – River
+ Deportivo Riestra – Talleres
+ Sarmiento – Estudiantes
+ Atlético Tucumán – Deportivo Madryn
+ Rosario Central – Ind. Rivadavia Mza.
+ Banfield – Vélez
+ Instituto – Platense
+ Boca – Independiente
+ San Lorenzo – Huracán
+ FECHA 12 – 18/04/2027
+ River – Argentinos
+ Unión – Tigre
+ Lanús – Gimnasia (Mza.)
+ Newell’s – Godoy Cruz
+ Central Córdoba – Gimnasia
+ Defensa y Justicia – Belgrano
+ Barracas Central – San Lorenzo
+ Platense – Boca
+ Vélez – Instituto
+ Ind. Rivadavia Mza. – Banfield
+ Deportivo Madryn – Rosario Central
+ Estudiantes – Atlético Tucumán
+ Talleres – Sarmiento
+ Huracán – Deportivo Riestra
+ Racing – Independiente
+ FECHA 13 – 25/04/2027
+ San Lorenzo – Defensa y Justicia
+ Belgrano – Central Córdoba
+ Gimnasia – Newell’s
+ Godoy Cruz – Lanús
+ Gimnasia (Mza.) – Unión
+ Tigre – River
+ Argentinos – Racing
+ Sarmiento – Huracán
+ Atlético Tucumán – Talleres
+ Rosario Central – Estudiantes
+ Banfield – Deportivo Madryn
+ Instituto – Ind. Rivadavia Mza.
+ Boca – Vélez
+ Independiente – Platense
+ Barracas Central – Deportivo Riestra
+ FECHA 14 – 02/05/2027
+ Racing – Tigre
+ River – Gimnasia (Mza.)
+ Unión – Godoy Cruz
+ Lanús – Gimnasia
+ Newell’s – Belgrano
+ Central Córdoba – San Lorenzo
+ Defensa y Justicia – Barracas Central
+ Vélez – Independiente
+ Ind. Rivadavia Mza. – Boca
+ Deportivo Madryn – Instituto
+ Estudiantes – Banfield
+ Talleres – Rosario Central
+ Huracán – Atlético Tucumán
+ Deportivo Riestra – Sarmiento
+ Argentinos – Platense
+ FECHA 15 – 09/05/2027
+ Barracas Central – Central Córdoba
+ San Lorenzo – Newell’s
+ Talleres – Lanús
+ Gimnasia – Unión
+ Godoy Cruz – River
+ Gimnasia (Mza.) – Racing
+ Tigre – Argentinos
+ Atlético Tucumán – Deportivo Riestra
+ Rosario Central – Huracán
+ Banfield – Belgrano
+ Instituto – Estudiantes
+ Boca – Deportivo Madryn
+ Independiente – Ind. Rivadavia Mza.
+ Platense – Vélez
+ Sarmiento – Defensa y Justicia
+Torneo Clausura LPF
+TORNEO CLAUSURA 2027
+ FECHA 1 – 04/07/2027
+ Ind. Rivadavia Mza. – Argentinos
+ Deportivo Madryn – Racing
+ Estudiantes – River
+ Talleres – Unión
+ Huracán – Lanús
+ Deportivo Riestra – Newell’s
+ Sarmiento – Central Córdoba
+ Platense – Gimnasia (Mza.)
+ Independiente – Godoy Cruz
+ Boca – Gimnasia
+ Instituto – Belgrano
+ Banfield – San Lorenzo
+ Rosario Central – Barracas Central
+ Atlético Tucumán – Defensa y Justicia
+ Vélez – Tigre
+ FECHA 2 – 11/07/2027
+ Newell’s – Sarmiento
+ Lanús – Deportivo Riestra
+ Unión – Huracán
+ River – Talleres
+ Racing – Estudiantes
+ Argentinos – Deportivo Madryn
+ Tigre – Ind. Rivadavia Mza.
+ Defensa y Justicia – Rosario Central
+ Barracas Central – Banfield
+ San Lorenzo – Instituto
+ Belgrano – Boca
+ Gimnasia – Independiente
+ Godoy Cruz – Platense
+ Gimnasia (Mza.) – Vélez
+ Central Córdoba – Atlético Tucumán
+ FECHA 3 – 18/07/2027
+ Deportivo Madryn – Tigre
+ Estudiantes – Argentinos
+ Talleres – Racing
+ Huracán – Boca
+ Deportivo Riestra – Unión
+ Sarmiento – Lanús
+ Atlético Tucumán – Newell’s
+ Vélez – Godoy Cruz
+ Platense – Gimnasia
+ Independiente – Belgrano
+ River – San Lorenzo
+ Instituto – Barracas Central
+ Banfield – Defensa y Justicia
+ Central Córdoba – Rosario Central
+ Ind. Rivadavia Mza. – Gimnasia (Mza.)
+ FECHA 4 – 25/07/2027
+ Lanús – Atlético Tucumán
+ Unión – Sarmiento
+ Boca – Deportivo Riestra
+ Racing – Huracán
+ Argentinos – Talleres
+ Tigre – Estudiantes
+ Gimnasia (Mza.) – Deportivo Madryn
+ Central Córdoba – Banfield
+ Defensa y Justicia – Instituto
+ Barracas Central – River
+ San Lorenzo – Independiente
+ Belgrano – Platense
+ Gimnasia – Vélez
+ Godoy Cruz – Ind. Rivadavia Mza.
+ Rosario Central – Newell’s
+ FECHA 5 – 01/08/2027
+ Estudiantes – Gimnasia (Mza.)
+ Talleres – Tigre
+ Huracán – Argentinos
+ Deportivo Riestra – Racing
+ Sarmiento – River
+ Atlético Tucumán – Unión
+ Lanús – Rosario Central
+ Ind. Rivadavia Mza. – Gimnasia
+ Vélez – Belgrano
+ Platense – San Lorenzo
+ Independiente – Barracas Central
+ Boca – Defensa y Justicia
+ Instituto – Central Córdoba
+ Newell’s – Banfield
+ Deportivo Madryn – Godoy Cruz
+ FECHA 6 – 15/08/2027
+ Unión – Rosario Central
+ River – Atlético Tucumán
+ Racing – Sarmiento
+ Argentinos – Deportivo Riestra
+ Tigre – Huracán
+ Gimnasia (Mza.) – Talleres
+ Godoy Cruz – Estudiantes
+ Newell’s – Instituto
+ Central Córdoba – Boca
+ Defensa y Justicia – Independiente
+ Barracas Central – Platense
+ San Lorenzo – Vélez
+ Belgrano – Ind. Rivadavia Mza.
+ Gimnasia – Deportivo Madryn
+ Banfield – Lanús
+ FECHA 7 – 22/08/2027
+ Talleres – Godoy Cruz
+ Huracán – Gimnasia (Mza.)
+ Deportivo Riestra – Tigre
+ Sarmiento – Argentinos
+ Atlético Tucumán – Racing
+ Rosario Central – Boca
+ Banfield – Unión
+ Deportivo Madryn – Belgrano
+ Ind. Rivadavia Mza. – San Lorenzo
+ Vélez – Barracas Central
+ Platense – Defensa y Justicia
+ Independiente – Central Córdoba
+ River – Newell’s
+ Instituto – Lanús
+ Estudiantes – Gimnasia
+ FECHA 8 – 29/08/2027
+ Boca – Banfield
+ Racing – Rosario Central
+ Argentinos – Atlético Tucumán
+ Tigre – Sarmiento
+ Gimnasia (Mza.) – Deportivo Riestra
+ Godoy Cruz – Huracán
+ Gimnasia – Talleres
+ Lanús – River
+ Newell’s – Independiente
+ Central Córdoba – Platense
+ Defensa y Justicia – Vélez
+ Barracas Central – Ind. Rivadavia Mza.
+ San Lorenzo – Deportivo Madryn
+ Belgrano – Estudiantes
+ Instituto – Unión
+ FECHA 9 – 05/09/2027
+ Huracán – Gimnasia
+ Deportivo Riestra – Godoy Cruz
+ Sarmiento – Gimnasia (Mza.)
+ Atlético Tucumán – Tigre
+ Rosario Central – Argentinos
+ Banfield – Racing
+ River – Instituto
+ Estudiantes – San Lorenzo
+ Deportivo Madryn – Barracas Central
+ Ind. Rivadavia Mza. – Defensa y Justicia
+ Vélez – Central Córdoba
+ Platense – Newell’s
+ Independiente – Lanús
+ Unión – Boca
+ Talleres – Belgrano
+ FECHA 10 – 12/09/2027
+ Racing – Instituto
+ Argentinos – Banfield
+ Tigre – Rosario Central
+ Gimnasia (Mza.) – Atlético Tucumán
+ Godoy Cruz – Sarmiento
+ Gimnasia – Deportivo Riestra
+ Belgrano – Huracán
+ Unión – Independiente
+ Lanús – Platense
+ Newell’s – Vélez
+ Central Córdoba – Ind. Rivadavia Mza.
+ Defensa y Justicia – Deportivo Madryn
+ Barracas Central – Estudiantes
+ San Lorenzo – Talleres
+ River – Boca
+ FECHA 11 – 19/09/2027
+ Deportivo Riestra – Belgrano
+ Sarmiento – Gimnasia
+ Atlético Tucumán – Godoy Cruz
+ Rosario Central – Gimnasia (Mza.)
+ Banfield – Tigre
+ Instituto – Argentinos
+ Boca – Racing
+ Talleres – Barracas Central
+ Estudiantes – Defensa y Justicia
+ Deportivo Madryn – Central Córdoba
+ Ind. Rivadavia Mza. – Newell’s
+ Vélez – Lanús
+ Platense – Unión
+ Independiente – River
+ Huracán – San Lorenzo
+ FECHA 12 – 10/10/2027
+ Argentinos – Boca
+ Tigre – Instituto
+ Gimnasia (Mza.) – Banfield
+ Godoy Cruz – Rosario Central
+ Gimnasia – Atlético Tucumán
+ Belgrano – Sarmiento
+ San Lorenzo – Deportivo Riestra
+ River – Platense
+ Unión – Vélez
+ Lanús – Ind. Rivadavia Mza.
+ Newell’s – Deportivo Madryn
+ Central Córdoba – Estudiantes
+ Defensa y Justicia – Talleres
+ Barracas Central – Huracán
+ Independiente – Racing
+ FECHA 13 – 17/10/2027
+ Sarmiento – San Lorenzo
+ Atlético Tucumán – Belgrano
+ Rosario Central – Gimnasia
+ Banfield – Godoy Cruz
+ Instituto – Gimnasia (Mza.)
+ Boca – Tigre
+ Argentinos – Independiente
+ Huracán – Defensa y Justicia
+ Talleres – Central Córdoba
+ Estudiantes – Newell’s
+ Deportivo Madryn – Lanús
+ Ind. Rivadavia Mza. – Unión
+ Vélez – River
+ Racing – Platense
+ Deportivo Riestra – Barracas Central
+ FECHA 14 – 31/10/2027
+ Tigre – Independiente
+ Gimnasia (Mza.) – Boca
+ Godoy Cruz – Instituto
+ Gimnasia – Banfield
+ Belgrano – Rosario Central
+ San Lorenzo – Atlético Tucumán
+ Barracas Central – Sarmiento
+ Racing – Vélez
+ River – Ind. Rivadavia Mza.
+ Unión – Deportivo Madryn
+ Lanús – Estudiantes
+ Newell’s – Talleres
+ Central Córdoba – Huracán
+ Defensa y Justicia – Deportivo Riestra
+ Platense – Argentinos
+ FECHA 15 – 07/11/2027
+ Atlético Tucumán – Barracas Central
+ Rosario Central – San Lorenzo
+ Banfield – Talleres
+ Instituto – Gimnasia
+ Boca – Godoy Cruz
+ Independiente – Gimnasia (Mza.)
+ Platense – Tigre
+ Deportivo Riestra – Central Córdoba
+ Huracán – Newell’s
+ Belgrano – Lanús
+ Estudiantes – Unión
+ Deportivo Madryn – River
+ Ind. Rivadavia Mza. – Racing
+ Vélez – Argentinos
+ Defensa y Justicia – Sarmiento
 Trofeo de Campeones Proyección
 Primera Nacional
 Primera B
 Primera C
 Torneo Regional Amateur
 Copa Argentina 
+Los cruces de 32avos de Final de la Copa Argentina
+Cruce 1: San Lorenzo – Kimberley de Mar del Plata
+Cruce 2: Huracán – Gimnasia de Chivilcoy
+Cruce 3: Boca – Atenas de Río Cuarto
+Cruce 4: River – Sol de América (Formosa)
+Cruce 5: Racing – Cipolletti
+Cruce 6: Independiente – Defensores de Villa Ramallo
+Cruce 7: Argentinos Juniors – Sportivo Italiano
+Cruce 8: Platense – Berazategui
+Cruce 9: Lanús – Olimpo
+Cruce 10: Banfield – Talleres de Remedios de Escalada
+Cruce 11: Estudiantes de La Plata – Arsenal
+Cruce 12: Gimnasia La Plata – Excursionistas
+Cruce 13: Belgrano de Córdoba – Sacachispas
+Cruce 14: Talleres de Córdoba – Luján
+Cruce 15: Newell’s – Cañuelas
+Cruce 16: Rosario Central – Douglas Haig
+Cruce 17: Vélez Sarsfield – San Martín de Formosa
+Cruce 18: Tigre – Alvarado
+Cruce 19: Godoy Cruz – Colegiales
+Cruce 20: Unión de Santa Fe – Temperley
+Cruce 21: Sarmiento de Junín – Deportivo Maipú
+Cruce 22: Aldosivi – Almirante Brown
+Cruce 23: Deportivo Madryn – Gimnasia y Tiro de Salta
+Cruce 24: Defensa y Justicia – Colón
+Cruce 25: Deportivo Riestra – Gimnasia de Jujuy
+Cruce 26: Barracas Central – Atlanta
+Cruce 27: Independiente Rivadavia – Tristán Suárez
+Cruce 28: Gimnasia de Mendoza – Ferrocarril Midland
+Cruce 29: Central Córdoba (SdE) – Deportivo Camioneros
+Cruce 30: Atlético Tucumán – Ciudad de Bolívar
+Cruce 31: Estudiantes de Río Cuarto – Ferro
+Cruce 32: Instituto de Córdoba – Deportivo Morón
 Supercopa Argentina 
 Trofeo de Campeones 2026
 Torneo Federal A 
